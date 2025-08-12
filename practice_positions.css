@@ -1,0 +1,23 @@
+.sidebar{
+    height: 400px;
+    width: 220px;
+    background-color: blueviolet;
+    margin-top:  70px; ;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    position: fixed;
+    top: 7px;
+
+    
+}
+
+.text{
+    margin-left: 250px;
+    margin-top: -350px;
+    position: relative;
+    top: 410px;
+    
+
+}
+
